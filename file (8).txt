@@ -1,0 +1,9 @@
+import { campaigns } from "./products";
+
+export async function getCampaigns() {
+  return campaigns;
+}
+
+export async function getCampaignById(id) {
+  return campaigns.find((c) => c.id == id);
+}

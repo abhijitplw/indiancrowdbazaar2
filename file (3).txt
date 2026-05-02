@@ -1,0 +1,20 @@
+import { getCampaigns } from "@/lib/api";
+import Link from "next/link";
+
+export default async function Home() {
+  const campaigns = await getCampaigns();
+
+  return (
+    <div style={{ display: "grid", gap: 40, gridTemplateColumns: "1fr 1fr" }}>
+      {campaigns.map((c) => (
+        <Link href={`/campaign/${c.id}`} key={c.id} style={{ textDecoration: "none", color: "black" }}>
+          <div style={{ border: "1px solid #E5E5E5", borderRadius: 12, padding: 16 }}>
+            <img src={c.images[0]} style={{ borderRadius: 12, marginBottom: 12 }} />
+            <h3 style={{ fontSize: 20 }}>{c.title}</h3>
+            <p>{c.discount}% unlocked · {c.buyers} buyers</p>
+          </div>
+        </Link>
+      ))}
+    </div>
+  );
+}

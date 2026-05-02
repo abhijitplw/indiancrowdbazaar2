@@ -1,0 +1,18 @@
+:root {
+  --black: #000000;
+  --white: #FFFFFF;
+  --gray-light: #F5F5F7;
+  --gray-mid: #E5E5E5;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--white);
+  color: var(--black);
+}
+
+img {
+  display: block;
+  width: 100%;
+}

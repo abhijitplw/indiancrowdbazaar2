@@ -1,0 +1,27 @@
+export default function OrderTracking() {
+  const steps = [
+    "Campaign Succeeded",
+    "Payment Captured",
+    "Packed",
+    "Shipped",
+    "Out for Delivery",
+    "Delivered",
+  ];
+
+  return (
+    <div>
+      <h1 style={{ fontSize: 28 }}>Order Tracking</h1>
+
+      {steps.map((s, i) => (
+        <div key={i} style={{
+          padding: 16,
+          border: "1px solid #E5E5E5",
+          borderRadius: 12,
+          marginTop: 16
+        }}>
+          {s}
+        </div>
+      ))}
+    </div>
+  );
+}

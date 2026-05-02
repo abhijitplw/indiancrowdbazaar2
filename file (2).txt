@@ -1,0 +1,19 @@
+export const metadata = {
+  title: "Indiancrowdbazaar",
+  description: "India’s premium group purchasing platform",
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>
+        <header style={{ padding: "20px 40px", borderBottom: "1px solid #E5E5E5" }}>
+          <h2 style={{ fontWeight: 600 }}>Indiancrowdbazaar</h2>
+        </header>
+        <main style={{ padding: "40px", maxWidth: "1200px", margin: "auto" }}>
+          {children}
+        </main>
+      </body>
+    </html>
+  );
+}

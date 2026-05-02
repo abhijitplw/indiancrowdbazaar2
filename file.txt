@@ -1,0 +1,36 @@
+indiancrowdbazaar/
+│
+├── app/
+│   ├── layout.tsx
+│   ├── globals.css
+│   ├── page.tsx
+│   ├── campaign/[id]/page.tsx
+│   ├── join/[id]/page.tsx
+│   ├── tracking/[id]/page.tsx
+│   ├── order/[id]/page.tsx
+│   ├── vendor/dashboard/page.tsx
+│   ├── vendor/create/page.tsx
+│   ├── vendor/upload/page.tsx
+│   └── vendor/manage/[id]/page.tsx
+│
+├── components/
+│   ├── Navbar.tsx
+│   ├── ProductCard.tsx
+│   ├── TierCard.tsx
+│   ├── ProgressBar.tsx
+│   ├── StepItem.tsx
+│   └── Button.tsx
+│
+├── lib/
+│   ├── api.ts
+│   └── products.ts
+│
+├── public/images/
+│   ├── camera.jpg
+│   ├── watch.jpg
+│   ├── laptop.jpg
+│   ├── headphones.jpg
+│   └── phone.jpg
+│
+├── next.config.js
+└── package.json

@@ -1,0 +1,30 @@
+import { getCampaignById } from "@/lib/api";
+
+export default async function Tracking({ params }) {
+  const c = await getCampaignById(params.id);
+
+  return (
+    <div>
+      <h1 style={{ fontSize: 28 }}>Progress: {c.title}</h1>
+
+      <div style={{
+        width: "100%",
+        background: "#F5F5F7",
+        borderRadius: 12,
+        height: 12,
+        marginTop: 20,
+        overflow: "hidden"
+      }}>
+        <div style={{
+          width: `${(c.buyers / c.nextTierAt) * 100}%`,
+          background: "black",
+          height: "100%"
+        }} />
+      </div>
+
+      <p style={{ marginTop: 10 }}>
+        {c.buyers}/{c.nextTierAt} buyers joined
+      </p>
+    </div>
+  );
+}

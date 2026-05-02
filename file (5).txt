@@ -1,0 +1,28 @@
+import { getCampaignById } from "@/lib/api";
+
+export default async function JoinCampaign({ params }) {
+  const c = await getCampaignById(params.id);
+
+  return (
+    <div>
+      <h1 style={{ fontSize: 30 }}>Join {c.title}</h1>
+
+      <p style={{ marginTop: 20 }}>Price Lock: ₹{c.price}</p>
+      <p style={{ marginTop: 10, fontSize: 14, color: "#555" }}>
+        Payment will only be captured once the campaign succeeds.
+      </p>
+
+      <button style={{
+        marginTop: 30,
+        padding: "16px 24px",
+        borderRadius: 8,
+        border: "1px solid black",
+        background: "black",
+        color: "white",
+        cursor: "pointer"
+      }}>
+        Authorize Payment
+      </button>
+    </div>
+  );
+}

@@ -1,0 +1,16 @@
+export const campaigns = [
+  {
+    id: 1,
+    title: "Professional Camera",
+    price: 320000,
+    buyers: 28,
+    nextTierAt: 50,
+    discount: 8,
+    images: ["/images/camera.jpg"],
+    tiers: [
+      { level: 1, buyers: 10, discount: 5 },
+      { level: 2, buyers: 25, discount: 8 },
+      { level: 3, buyers: 50, discount: 12 }
+    ]
+  }
+];
